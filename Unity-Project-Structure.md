@@ -28,14 +28,18 @@ Assets/
 │   ├── Playgrounds/     # Feature-specific sandbox scenes
 │   └── Templates/       # Base scenes used to create new features
 ├── Scripts/                 # All C# Source Code
-│   ├── Editor/          # Custom inspector tools and handles
+│   ├── Editor/          # Custom Unity tools and windows using UI Toolkit
 │   ├── Gameplay/        # Player logic, enemies, mechanics
 │   ├── Systems/         # Core architectures, saving, audio managers
-│   └── UI/              # Controllers for menus and HUDs
+│   └── UI/              # C# Controllers (Event Handling, C# Custom Controls)
 ├── Settings/                # Unity configurations (Input System, URP/HDRP)
-└── UI/                      # UI Visual Structure
-    ├── Fonts/           # TextMeshPro font assets
-    └── Prefabs/         # Complete Canvas/Menu prefabs (UI_...)
+├── UI/
+│   ├── Components/     # Reusable elements (Buttons, Cards, HealthBars in UXML + USS)
+│   ├── Views/          # Full screens (MainMenu.uxml, HUD.uxml, PauseMenu.uxml)
+│   ├── Styles/         # USS stylesheets (Global.uss, Variables.uss, Themes/)
+│   ├── Fonts/          # Font Assets (TextMeshPro / UI Toolkit)
+│   ├── Sprites/        # Interface-specific textures, icons, and vectors
+│   └── Settings/       # PanelSettings.asset (Resolution scaling, default themes)
 
 ```
 
